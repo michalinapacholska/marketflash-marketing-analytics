@@ -1,0 +1,19 @@
+{
+  "campaign_rows": 1000,
+  "unique_campaigns": 1000,
+  "channels": 5,
+  "start_date_min": "2023-01-01",
+  "end_date_max": "2024-01-25",
+  "missing_views": 184,
+  "observed_views": 816,
+  "observed_views_below_clicks": 18,
+  "observed_views_below_engagement_events": 30,
+  "reported_conversions_above_clicks": 71,
+  "valid_ctr_campaigns": 798,
+  "valid_conversion_ratio_campaigns": 929,
+  "missing_sales": 296,
+  "missing_sales_all_signup": true,
+  "spend_total": 24893187.46,
+  "reported_conversions": 509878,
+  "sales_revenue_total": 36469702.76
+}
