@@ -1,0 +1,13 @@
+# Do not publish original campaign records, contact details, database exports or credentials.
+data/
+*.xlsx
+*.xlsm
+*.csv
+!results/*.csv
+*.db
+*.sqlite*
+*.env
+.env*
+.venv/
+__pycache__/
+.ipynb_checkpoints/
